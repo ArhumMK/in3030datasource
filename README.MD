@@ -1,0 +1,2 @@
+- /csv - Raw CSVs, data.
+- /src - python venv, for python scripts to use for formatting.
