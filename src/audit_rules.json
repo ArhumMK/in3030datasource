@@ -1,0 +1,69 @@
+{
+  "study_start": "2018-04-01",
+  "study_end": "2023-03-01",
+  "crs_trial_start": "2019-05-01",
+  "crs_trial_end": "2023-03-01",
+  "crs_trial_codes_through_september_2020": ["RC9","RGT","RQM","RDU","RYJ","RNQ","RXF","RVW","RX1","RK9","RD3","RHU","RFR","RGR"],
+  "crs_dorset_successor_start": "2020-10-01",
+  "crs_dorset_predecessor": "RD3",
+  "crs_dorset_successor": "R0D",
+  "known_type1_boundary_events": [
+    {"month":"2018-07-01","codes":["RRK","RR1"],"note":"Heart of England activity joins University Hospitals Birmingham reporting in July; legal acquisition April 2018."},
+    {"month":"2018-07-01","codes":["RDE","RGQ"],"note":"Colchester and Ipswich form East Suffolk and North Essex."},
+    {"month":"2018-07-01","codes":["RTG","RJF"],"note":"Derby and Burton merger."},
+    {"month":"2019-04-01","codes":["RE9","RLN","R0B"],"note":"South Tyneside and Sunderland merger."},
+    {"month":"2019-10-01","codes":["RNL","RNN"],"note":"North Cumbria reorganisation."},
+    {"month":"2019-10-01","codes":["REM","RQ6"],"note":"Aintree and Royal Liverpool merger."},
+    {"month":"2020-04-01","codes":["RA7","RA3"],"note":"Bristol and Weston merger."},
+    {"month":"2020-04-01","codes":["RAJ","RDD","RQ8"],"note":"Mid and South Essex merger."},
+    {"month":"2020-04-01","codes":["RC9","RC1"],"note":"Bedfordshire Hospitals merger."},
+    {"month":"2020-04-01","codes":["RH5","RBA"],"note":"Somerset merger."},
+    {"month":"2020-10-01","codes":["RD3","RDZ","R0D"],"note":"University Hospitals Dorset merger."},
+    {"month":"2021-04-01","codes":["RYR","RXH"],"note":"University Hospitals Sussex merger."},
+    {"month":"2021-04-01","codes":["R0A","RW6"],"note":"Transfer of North Manchester General services to Manchester University."},
+    {"month":"2021-10-01","codes":["RM3","RW6"],"note":"Remaining Pennine Acute services transfer to Salford Royal / Northern Care Alliance."},
+    {"month":"2022-04-01","codes":["RH8","RBZ"],"note":"Royal Devon merger."}
+  ],
+  "region_labels": {
+    "NHS ENGLAND EAST OF ENGLAND": "East of England",
+    "NHS ENGLAND EAST OF ENGLAND (EAST)": "East of England",
+    "NHS ENGLAND LONDON": "London",
+    "NHS ENGLAND MIDLANDS": "Midlands",
+    "NHS ENGLAND MIDLANDS (CENTRAL MIDLANDS)": "Midlands",
+    "NHS ENGLAND MIDLANDS (NORTH MIDLANDS)": "Midlands",
+    "NHS ENGLAND MIDLANDS (WEST MIDLANDS)": "Midlands",
+    "NHS ENGLAND MIDLANDS AND EAST (CENTRAL MIDLANDS)": "Midlands",
+    "NHS ENGLAND MIDLANDS AND EAST (EAST)": "East of England",
+    "NHS ENGLAND MIDLANDS AND EAST (NORTH MIDLANDS)": "Midlands",
+    "NHS ENGLAND MIDLANDS AND EAST (WEST MIDLANDS)": "Midlands",
+    "NHS ENGLAND NORTH (CHESHIRE AND MERSEYSIDE)": "North West",
+    "NHS ENGLAND NORTH (CUMBRIA AND NORTH EAST)": "North East and Yorkshire",
+    "NHS ENGLAND NORTH (GREATER MANCHESTER)": "North West",
+    "NHS ENGLAND NORTH (LANCASHIRE AND SOUTH CUMBRIA)": "North West",
+    "NHS ENGLAND NORTH (YORKSHIRE AND HUMBER)": "North East and Yorkshire",
+    "NHS ENGLAND NORTH EAST AND YORKSHIRE": "North East and Yorkshire",
+    "NHS ENGLAND NORTH EAST AND YORKSHIRE (CUMBRIA AND NORTH EAST)": "North East and Yorkshire",
+    "NHS ENGLAND NORTH EAST AND YORKSHIRE (YORKSHIRE AND HUMBER)": "North East and Yorkshire",
+    "NHS ENGLAND NORTH WEST": "North West",
+    "NHS ENGLAND NORTH WEST (CHESHIRE AND MERSEYSIDE)": "North West",
+    "NHS ENGLAND NORTH WEST (GREATER MANCHESTER)": "North West",
+    "NHS ENGLAND NORTH WEST (LANCASHIRE AND SOUTH CUMBRIA)": "North West",
+    "NHS ENGLAND SOUTH EAST": "South East",
+    "NHS ENGLAND SOUTH EAST (HAMPSHIRE, ISLE OF WIGHT AND THAMES VALLEY)": "South East",
+    "NHS ENGLAND SOUTH EAST (KENT, SURREY AND SUSSEX)": "South East",
+    "NHS ENGLAND SOUTH WEST": "South West",
+    "NHS ENGLAND SOUTH WEST (SOUTH WEST NORTH)": "South West",
+    "NHS ENGLAND SOUTH WEST (SOUTH WEST SOUTH)": "South West"
+  },
+  "region_overrides": [
+    {"codes":["RC1","RC9","RD8","RWG","RWH","RY4","Y02428"],"start":"2018-04-01","end":"2019-03-01","original_region":"Midlands","region":"East of England","note":"Fixed 2019 footprints: Bedfordshire/Luton/Milton Keynes and Hertfordshire/West Essex."},
+    {"codes":["RTX"],"start":"2018-04-01","end":"2018-11-01","original_region":"North East and Yorkshire","region":"North West","note":"Morecambe Bay reports under Lancashire/South Cumbria from December 2018; fixed footprint rather than as-reported region."}
+  ],
+  "region_unresolved": [
+    {"code":"AXT02","month":"2019-04-01","note":"Shakespeare Walk-In Centre appears under West Midlands after eleven months under Yorkshire and Humber. Retain original parent label, leave fixed region blank."}
+  ],
+  "type_mix_review": [
+    {"code":"RVV","start":"2023-02-01","end":"2023-03-01","note":"East Kent shift in Type 1 vs Other activity; reason unverified, not an exclusion."}
+  ],
+  "type3_period_caution_start":"2022-08-01"
+}
