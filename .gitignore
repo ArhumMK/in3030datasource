@@ -1,0 +1,2 @@
+# ignore raw csv data (60 files, one per month) kept locally for processing
+/csv/
