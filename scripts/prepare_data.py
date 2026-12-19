@@ -1,5 +1,5 @@
 """Lossless count extraction for the audited NHS monthly A&E dataset.
-Requires Python 3.9+ (standard library only). No downloads or repository writes.
+Requires Python 3.10+ (standard library only).
 """
 import argparse
 import csv
